@@ -1,0 +1,18 @@
+[
+  {
+    "id": "python-functions-001",
+    "intent": "definition",
+    "language": "en",
+    "question": "What is a Python function?",
+    "expected_source_keywords": ["reusable", "def"],
+    "reference_answer": "A reusable block of code defined with def."
+  },
+  {
+    "id": "python-functions-002",
+    "intent": "definition",
+    "language": "hinglish",
+    "question": "Python mein function kya hota hai?",
+    "expected_source_keywords": ["reusable", "def"],
+    "reference_answer": "A reusable block of code defined with def."
+  }
+]
